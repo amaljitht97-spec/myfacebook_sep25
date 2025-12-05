@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 50px;
+}
+.wrapper{
+    max-width: 900px;
+    margin: auto;
+    background-color: lightgray;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    /* grid-template-rows: 100px 100px 100px; */
+    grid-auto-rows: 125px;
+    grid-gap: 20px;
+    /* border: ; */
+}
